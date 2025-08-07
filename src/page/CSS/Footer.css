@@ -1,0 +1,30 @@
+
+.modern-footer {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+.footer-link {
+  cursor: pointer;
+  user-select: none;
+  text-decoration: none !important;
+}
+
+.footer-link:hover {
+  color: #0d6efd !important;
+  text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.footer-logo {
+  filter: brightness(0) invert(1);
+}
+
+@media (max-width: 576px) {
+  .modern-footer {
+    text-align: center;
+  }
+  .modern-footer .d-flex {
+    justify-content: center !important;
+  }
+}

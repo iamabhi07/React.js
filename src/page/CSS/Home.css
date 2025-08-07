@@ -1,0 +1,48 @@
+
+.project-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.image-overlay-container {
+  position: relative;
+}
+
+.project-image {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+  border-radius: 12px;
+}
+
+.image-overlay-container:hover .overlay {
+  opacity: 1;
+}
+
+.about-us-heading {
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #00d4ff;
+}
+
+.custom-tooltip {
+  font-size: 0.9rem;
+  background-color: #333;
+  color: #fff;
+}
