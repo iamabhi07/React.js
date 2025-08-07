@@ -1,38 +1,304 @@
-.App {
-  text-align: center;
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* bg image overlay */
+body{
+  background-image: linear-gradient(rgba(47, 23, 15, 0.65), rgba(47, 23, 15, 0.65)), url("./img/img1.jpg");
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Header start */
+.site-heading {
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+  text-transform: uppercase;
+  line-height: 1;
+  font-family: "Raleway", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 }
+.site-heading .site-heading-upper {
+  color: #e6a756;
+  display: block;
+  font-size: 2rem;
+  font-weight: 800;
+}
+.site-heading .site-heading-lower {
+  color: #f6e1c5;
+  font-size: 5rem;
+  font-weight: 100;
+  line-height: 4rem;
+}
+/* Header End */
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* Navigation Start */
+#mainNav{
+  background-color: rgba(47, 23, 15, 0.9);
+  font-family: "Raleway", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  align-items: center;
+}
+.navbar{
+  padding: 20px;
+}
+.nav-container{
+  list-style: none;
+  display: flex; 
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+}
+.link-nav{
+  display: inline;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 800;
+  text-decoration: none; 
+  font-size: 0.9rem; 
+  transition: color 0.3s;
+}
+.link-nav:hover{
+  color: rgba(255, 255, 255, 0.4);
+}
+/* Navigation End */
+
+
+/* Main Section Start  */
+section {
+  display: block;
+  unicode-bidi: isolate;
+}
+.sec-container{
+  max-width: 1320px;
+}
+.intro{
+  position: relative;
+}
+.intro .intro-img{
+  width: 75%;
+  float: right;
+}
+.intro .intro-text {
+  width: 45%;
+  left: 0;  
+  margin-top: 3rem;
+  position: absolute;
+  background-color: #f6e1c5;
+}
+.section-heading {
+  text-transform: uppercase;
+}
+.section-heading .section-heading-upper {
+  display: block;
+  font-size: 1rem;
+  font-weight: 800;
+}
+.section-heading .section-heading-lower {
+  display: block;
+  font-size: 3rem;
+  font-weight: 100;
+}
+p{
+  line-height: 1.75;
+}
+.intro .intro-text .intro-button {
+  width: 100%;
+  left: 0;
+  position: absolute;
+  bottom: -2rem;
+}
+.btn-xl {
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  background-color: #e6a756;
+  color: black;
+  border: none;
+  border-radius: 10px;
 }
 
-.App-link {
-  color: #61dafb;
+
+/* PAGE-SECTION Start */
+.section {
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+}
+.cta {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  background-color: rgba(230, 167, 86, 0.9);
+}
+.container{
+  max-width: 1320px;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.col-xl-9 {
+  flex: 0 0 auto;
+  width: 75%;
+  
+}
+.cta .cta-inner {
+  position: relative;
+  padding: 3rem;
+  margin: 0.5rem;
+}
+.bg-faded {
+  background-color: #f6e1c5;
+}
+.rounded {
+  border-radius: var(--bs-border-radius) !important;
+}
+.cta .cta-inner:before {
+  border-radius: 0.5rem;
+  content: "";
+  position: absolute;
+  top: -0.5rem;
+  bottom: -0.5rem;
+  left: -0.5rem;
+  right: -0.5rem;
+  border: 0.25rem solid rgba(255, 255, 255, 0.85);
+  z-index: -1;
+}
+.section-heading{
+    text-transform: uppercase;
+}
+.section-heading-upper{
+  display: block;
+    font-size: 1rem;
+    font-weight: 800;
+}
+.section-heading-lower{
+  display: block;
+  font-size: 3rem;
+  font-weight: 100;
+}
+/* Main Section End  */
+
+/* Footer Start  */
+.footer {
+  background-color: rgba(47, 23, 15, 0.9);
+  color: #f6e1c5;
+}
+.coffee-footer {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+.footer-top div {
+  flex: 1 1 200px;
+}
+.footer-top h3 {
+  margin-bottom: 10px;
+}
+.coffee-footer a {
+  color: #ffccbc;
+  text-decoration: none;
+}
+.coffee-footer a:hover {
+  text-decoration: underline;
+}
+.footer-bottom {
+  border-top: 1px solid #ffccbc33;
+  margin-top: 20px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+.footer-bottom a {
+  margin-left: 10px;
+}
+/* Footer End */
+
+
+/* About Start  */
+.about-heading-img{
+  position: relative;
+  z-index: 0;
+}
+.about-heading .about-heading-content {
+  margin-top: -5rem;
+  position: relative;
+  z-index: 1;
+}
+/* About End  */
+
+
+/* Product Start  */
+.product-item .product-item-title {
+  position: relative;
+  z-index: 1;
+  margin-bottom: -3rem;
+}
+.product-item .product-item-img {
+  position: relative;
+  z-index: 0;
+  max-width: 60vw;
+}
+.product-item .product-item-description {
+  position: relative;
+  z-index: 1;
+  margin-top: -3rem;
+  max-width: 50vw;
+}
+/* Product End  */
+
+
+/* Store Start */
+.list-unstyled{
+  padding-left: 0;
+  list-style: none;
+}
+.list-hours {
+  width: 50%;
+  font-size: 1.1rem;
+}
+.list-hours .list-hours-item {
+  border-bottom: 1px solid rgba(230, 167, 86, 0.5);
+  padding-bottom: 0.25rem;
+  margin-bottom: 1rem;
+  font-style: italic;
+}
+li {
+  display: list-item;
+  text-align: -webkit-match-parent;
+  unicode-bidi: isolate;
+}
+.list-hours .list-hours-item.today {
+  font-weight: bold;
+  color: #e6a756;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+/* Store End */
+
+
+/* BookTable */
+
+.reservation{
+  background-color: #F1E7D7;
+  border-radius: 15px;
+}
+.text-brown {
+  color:rgba(90, 50, 50, 0.9);
+}
+
+@media (max-width: 576px) {
+  .reservation h2 {
+    font-size: 1.8rem;
   }
 }
+
+
