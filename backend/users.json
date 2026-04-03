@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1775215215139,
+    "name": "abhi patel",
+    "email": "abhi@gmail.com",
+    "password": "$2b$10$ChzclS9ebjPSchDCXUUy/e1YxDPlDO9xW2jI4PJcvRz2pccoOyFeC"
+  },
+  {
+    "id": 1775219129517,
+    "name": "Abhi Patel",
+    "email": "Abhii@gmail.com",
+    "password": "$2b$10$MNbElWl3dSL96uDRHVOYXOJTFhxGd.8C9yJ3rI5wqD5aNMtbZi7/."
+  },
+  {
+    "id": 1775219436180,
+    "name": "Radha",
+    "email": "radha@gmail.com",
+    "password": "$2b$10$LXIV/GFfRrYNpDddQpkNEO20mR4sHZrIwePRTgzLkGgrJbMmdkrGG"
+  },
+  {
+    "id": 1775219624884,
+    "name": "Manual Test",
+    "email": "manual@test.com",
+    "password": "$2b$10$XeFfjYWv76VbpQmxtalXuO/Q8hQIwf5.hlJj01rK1XiJuiWJEsP7."
+  },
+  {
+    "id": 1775219771554,
+    "name": "abhi patel",
+    "email": "radha2@gmail.com",
+    "password": "$2b$10$1IaCnxOZMgYzE9QmDw9An.oE3v.s5Ytx9ttioRlEPWFL1QMJDiINy"
+  },
+  {
+    "id": 1775220175305,
+    "name": "yyyyyy",
+    "email": "yy@gmail.com",
+    "password": "$2b$10$WwDc2ZVutK7UPCDmTpYe5uzcNCHbg5zzrBhV06Yfy0k9ajEVLFefW"
+  }
+]
